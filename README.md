@@ -1,18 +1,23 @@
-# GitHub Repository Bootstrap
+# FMCGAssetGuardMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+**Historical consolidation reference — not a separate active product.**
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+This repository preserves product-context notes for a historical FMCG production-equipment predictive-maintenance concept. That concept is consolidated into [ProductionAssetHealthMesh](https://github.com/mojtaba-arvin/productionassethealthmesh), which is the canonical active repository for FMCG production-equipment health monitoring.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The historical concept concerned equipment condition and maintenance needs using operating measurements, maintenance history, and sensor data where available. Its enduring context is retained here so that the product boundary, adjacent market references, and outstanding verification questions remain understandable without creating a parallel product definition or roadmap.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+This repository does not claim that every historical requirement has already been transferred or verified in the canonical repository. Any remaining unique asset, sensor, operating-context, or evaluation requirement should be checked against the canonical product documentation before it is treated as current scope.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Historical product overview](docs/product/overview.md)
+- [Historical scope and consolidation boundary](docs/product/scope.md)
+- [Historical competitive landscape](docs/product/competitive-landscape.md)
+- [Historical naming status](docs/product/naming.md)
+- [Consolidation verification questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not a separate product implementation or roadmap.
 
 ## Why this exists
 
